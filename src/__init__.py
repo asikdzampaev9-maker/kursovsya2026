@@ -5,7 +5,3 @@
 __version__ = '1.0.0'
 __author__ = 'А.Д. Джампаев'
 __description__ = 'Гибридная архитектура CNN+LSTM для прогнозирования волатильности'
-
-from . import config
-
-__all__ = ['config']
