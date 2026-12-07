@@ -42,3 +42,7 @@ requests==2.31.0
 # Jupyter
 jupyter==1.0.0
 ipykernel==6.27.1
+
+# GUI and Packaging
+pyinstaller==6.3.0
+py2app==0.28.6
